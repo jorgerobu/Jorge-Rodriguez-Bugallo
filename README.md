@@ -41,8 +41,6 @@ Hola, me llamo Jorge Rodríguez, soy estudiante de segundo año del ciclo superi
 
 Puedes encontrarme aquí:  
 📧 [jorgerodriguezbugallo@gmail.com](mailto:jorgerodriguezbugallo@gmail.com)  
-📞 [635396259](tel:+34635396259)  
-📍 Rosalía de castro 1, 36163 Poio, Pontevedra  
 
 ---
 
